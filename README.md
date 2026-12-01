@@ -2,7 +2,7 @@
 
 ### Computer Science Student | AI/ML & Data Analytics Enthusiast
 
-I'm currently pursuing B.Tech in Computer Science (AI & ML) with a passion for turning data into actionable insights. My work spans across Python-based data processing, SQL analytics, interactive dashboard development, and machine learning applications.
+I'm a B.Tech Graduate in Computer Science (AI & ML) with a passion for turning data into actionable insights. My work spans across Python-based data processing, SQL analytics, interactive dashboard development, and machine learning applications.
 
 ---
 
