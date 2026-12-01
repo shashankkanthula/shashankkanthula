@@ -51,7 +51,7 @@ A comprehensive retail sales analytics project that transforms raw sales data in
 - Implemented trend analysis to identify high-performing products and seasonal patterns
 - Created automated reporting workflows for business stakeholders
 
-[View Project](https://github.com/shashankkanthula/retail-sales-analytics) | [See Dashboard](#retail-dashboard)
+[View Project](https://github.com/shashankkanthula/retail-sales-analytics) 
 
 ---
 
@@ -208,4 +208,4 @@ Hyderabad, India | 2022 – 2026
 
 ---
 
-*Built with ❤️ by Shashank Kanthula | Proudly created with [GPRM](https://gprm.itsvg.in)*
+*Built with ❤️ by Shashank Kanthula*
